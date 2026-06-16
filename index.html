@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Griya Hanif | Toko Busana Muslim Premium</title>
+    <meta name="description" content="Temukan koleksi busana muslim premium, gamis, koko, perlengkapan ibadah, dan sarimbit keluarga berkualitas terbaik di Griya Hanif. Belanja mudah via WhatsApp.">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#b7046c",
+                        "primary-container": "#ff4fa3",
+                        "secondary": "#864c6a",
+                        "secondary-container": "#ffb7da",
+                        "tertiary": "#865046",
+                        "tertiary-container": "#c28478",
+                        "surface": "#fbf9f8",
+                        "surface-dim": "#dcd9d9",
+                        "surface-bright": "#fbf9f8",
+                        "surface-container": "#f0eded",
+                        "surface-container-high": "#eae8e7",
+                        "surface-container-highest": "#e4e2e1",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1b1c1c",
+                        "on-surface-variant": "#584048",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "outline": "#8b7078",
+                        "outline-variant": "#dfbec8",
+                        "background": "#fbf9f8",
+                        "on-background": "#1b1c1c"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "xl": "80px",
+                        "lg": "48px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "xs": "4px",
+                        "md": "24px",
+                        "gutter": "24px",
+                        "container-max": "1200px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "title-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "display-lg": ["Playfair Display"],
+                        "label-md": ["Plus Jakarta Sans"],
+                        "headline-md-mobile": ["Playfair Display"]
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-body-md bg-background text-on-background">
+
+    <!-- Top Navigation Bar -->
+    <nav class="bg-surface/85 backdrop-blur-md dark:bg-surface-dim/85 w-full top-0 sticky z-50 shadow-sm transition-all duration-300">
+        <div class="flex justify-between items-center max-w-[1200px] mx-auto px-gutter py-md">
+            
+            <!-- Mobile Hamburger Menu Button -->
+            <button class="md:hidden text-primary mobile-menu-toggle focus:outline-none p-1 hover:bg-primary/10 rounded-lg transition-colors" aria-label="Buka Menu">
+                <span class="material-symbols-outlined text-[28px]">menu</span>
+            </button>
+
+            <!-- Brand Logo -->
+            <a href="#" class="font-headline-md text-[26px] md:text-3xl font-bold text-primary tracking-wide">Griya Hanif</a>
+            
+            <!-- Desktop Navigation Links -->
+            <div class="hidden md:flex items-center gap-lg">
+                <a class="text-primary font-bold border-b-2 border-primary pb-1 transition-colors" href="#">Home</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="#kategori">Kategori</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="#koleksi">Produk</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="#tentang-kami">Tentang Kami</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="#faq">FAQ</a>
+                <a class="text-on-surface-variant hover:text-primary transition-colors" href="#kontak">Kontak</a>
+            </div>
+
+            <!-- Search, Cart & Action Button -->
+            <div class="flex items-center gap-md">
+                <button class="text-primary p-2 hover:bg-primary/10 rounded-full transition-all search-trigger" aria-label="Cari Produk">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+                <button class="text-primary p-2 hover:bg-primary/10 rounded-full transition-all relative" aria-label="Keranjang Belanja">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span class="absolute top-0 right-0 bg-primary text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold cart-badge">2</span>
+                </button>
+                <a href="https://wa.me/6285746814181" target="_blank" class="hidden lg:inline-flex bg-primary text-white px-md py-sm rounded-lg text-label-md font-label-md hover:bg-primary/90 transition-all shadow-md hover:shadow-lg active:scale-95 items-center gap-sm">
+                    <span class="material-symbols-outlined text-sm">chat</span>
+                    Consult via WhatsApp
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slide-in Mobile Drawer Navigation -->
+    <div class="mobile-nav-drawer fixed inset-y-0 right-0 w-64 bg-surface dark:bg-surface-dim shadow-2xl z-55 transform translate-x-full transition-transform duration-300 md:hidden z-[60]">
+        <div class="p-md flex justify-between items-center border-b border-outline-variant">
+            <span class="font-headline-md text-xl text-primary font-bold">Menu Navigasi</span>
+            <button class="mobile-menu-close text-on-surface-variant hover:text-primary p-1" aria-label="Tutup Menu">
+                <span class="material-symbols-outlined text-[28px]">close</span>
+            </button>
+        </div>
+        <div class="p-md flex flex-col gap-md">
+            <a class="text-primary font-bold py-2 border-b border-outline-variant/30 mobile-menu-close" href="#">Home</a>
+            <a class="text-on-surface-variant hover:text-primary py-2 border-b border-outline-variant/30 mobile-menu-close" href="#kategori">Kategori</a>
+            <a class="text-on-surface-variant hover:text-primary py-2 border-b border-outline-variant/30 mobile-menu-close" href="#koleksi">Produk</a>
+            <a class="text-on-surface-variant hover:text-primary py-2 border-b border-outline-variant/30 mobile-menu-close" href="#tentang-kami">Tentang Kami</a>
+            <a class="text-on-surface-variant hover:text-primary py-2 border-b border-outline-variant/30 mobile-menu-close" href="#faq">FAQ</a>
+            <a class="text-on-surface-variant hover:text-primary py-2 mobile-menu-close" href="#kontak">Kontak</a>
+            <hr class="border-outline-variant my-2">
+            <a href="https://wa.me/6285746814181" target="_blank" class="w-full bg-primary text-white py-3 rounded-lg text-center font-bold flex items-center justify-center gap-sm shadow-md">
+                <span class="material-symbols-outlined">chat</span>
+                WhatsApp Konsultasi
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-[85vh] flex items-center overflow-hidden bg-surface-container-low">
+        <div class="absolute inset-0 geometric-bg"></div>
+        <div class="max-w-[1200px] mx-auto px-gutter grid md:grid-cols-2 gap-lg items-center relative z-10 py-xl">
+            <div class="space-y-md">
+                <span class="text-primary font-bold tracking-widest uppercase text-label-md">Koleksi Terbaru 2024</span>
+                <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg leading-tight text-on-surface">
+                    Elegan & Sahaja dalam <span class="text-primary">Kesucian Hati</span>
+                </h1>
+                <p class="text-body-lg text-on-surface-variant max-w-md">
+                    Temukan harmoni antara tradisi dan modernitas dalam setiap jahitan koleksi busana muslim premium kami.
+                </p>
+                <div class="flex flex-wrap gap-md pt-md">
+                    <a class="bg-primary text-white px-lg py-md rounded-lg font-title-lg hover:scale-105 transition-transform shadow-lg flex items-center gap-sm" href="#koleksi">
+                        Lihat Koleksi Terbaru
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+            <div class="relative mt-lg md:mt-0">
+                <div class="absolute -top-8 -left-8 w-32 h-32 bg-primary/10 rounded-full blur-3xl"></div>
+                <div class="absolute -bottom-10 -right-10 w-48 h-48 bg-secondary/10 rounded-full blur-3xl"></div>
+                <div class="relative z-10 rounded-[2rem] overflow-hidden shadow-2xl transition-transform duration-500 group animate-float mx-auto max-w-[380px] md:max-w-full">
+                    <img alt="Griya Hanif Latest Collection" class="w-full aspect-[4/5] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7G4s0maDIl8DDEtvyiAMQW-iAhZrZbptj12ky9pNYndPXK0UT3OH_cquoB4nBnrG1a5sxbEJE0CQGVnQ6kzCjqzEI7wFQzM6IMLo8pXea6MWrvbVSYzEEZalwfEjBiByQxcwq-_Q8I3yp9cwRwR2nrAQXq5rjxbklLEpCEIxBP_s8YlDI1bZmIuW1b4Q21yTvuRBpMQL1Dqb42Y0GmpIuaG3uAjuoFIR0wF3aXUgDsNr2GFdZ6fseFRp9ifrjlWH-5J56LklSR2g">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Product Categories -->
+    <section id="kategori" class="py-xl bg-white scroll-mt-20">
+        <div class="max-w-[1200px] mx-auto px-gutter text-center">
+            <h2 class="font-headline-md text-[28px] md:text-headline-md text-on-surface mb-xl font-bold">Pilih Berdasarkan Kategori</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-md md:grid-cols-5 md:gap-lg">
+                <!-- Category Item -->
+                <a class="group flex flex-col items-center gap-md" href="#koleksi">
+                    <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-surface-container-high group-hover:border-primary transition-colors duration-300 shadow-md">
+                        <img alt="Busana Wanita" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6U82U6k8jGg8ixbL_tP8EfxBEj6VEoeY_cN4rLhJol745RwmeLaE6XMHGJQQEqxePF3lhbCeCzEh6MUT2Im7AIdpvbOpjMG7L2Pw7aVNnT7TKnQpuAKLD6DyVtNDBGHU-cX9kFVqHo2tXDCFDs2EpIsw7KWv6J_dt2E7K5yalopu-HuwaXuQGBmGZxC7SkTOBzXW7kNqaa67UF4mpZ1wW0B_HJaV7DRTLL2ry6CaAAGqVGsS3MgbbZADPnVDAJazjY6WMadMaq0Q">
+                    </div>
+                    <span class="font-title-lg text-base md:text-lg text-on-surface group-hover:text-primary transition-colors font-semibold">Busana Wanita</span>
+                </a>
+                <!-- Category Item -->
+                <a class="group flex flex-col items-center gap-md" href="#koleksi">
+                    <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-surface-container-high group-hover:border-primary transition-colors duration-300 shadow-md">
+                        <img alt="Busana Pria" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCU6k0jICNCl97v0P2ZvPuwLufth9-UqD2rGK6qhmX9Q3PbB9Vk2QJqrXWcWONEkona_2cXUrTc4luJNmz4nOi_bER5ISIw-idilByL1dZ_DTc2SfOF52eYTYEIW5ZawF0esBnhdBzVEe7-ieMC-dOWCMBuSzY8_SfEWKzbxMxQfoRK-xp_8JZkurPgsns13-A_kNZ5yCKlHklWRlUI4B2y-ZTpRhQDCrHiNEVfp4QA2MB6GKYYDgn0YFrRYXgzgwTgAMAAbZjTNx0">
+                    </div>
+                    <span class="font-title-lg text-base md:text-lg text-on-surface group-hover:text-primary transition-colors font-semibold">Busana Pria</span>
+                </a>
+                <!-- Category Item -->
+                <a class="group flex flex-col items-center gap-md" href="#koleksi">
+                    <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-surface-container-high group-hover:border-primary transition-colors duration-300 shadow-md">
+                        <img alt="Busana Anak" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIpo132h3CfSxeQAyl8Vh8a9g3df-2vNrdvDUHHQH8bU2NZorTIOobyKOSL4BR9Z22DSNEuZzG1KaDsRUWXSGOLiAdilbEdCrwOv7TejxjQgsfyThw2wvTicygKhgQBb8ItTg4_l2h60hD44UAmb3DokQy9lU1MCKb45Djy0yEEGHHV3rQm65aNwddhQnnzNs_-sNNuEiTWsoujgdxAgJBdUH2WnGxVu9axwDTYVhtNAujf1qxssKtNbQ4LFXEasLyJ-XQxBvABrc">
+                    </div>
+                    <span class="font-title-lg text-base md:text-lg text-on-surface group-hover:text-primary transition-colors font-semibold">Busana Anak</span>
+                </a>
+                <!-- Category Item -->
+                <a class="group flex flex-col items-center gap-md" href="#koleksi">
+                    <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-surface-container-high group-hover:border-primary transition-colors duration-300 shadow-md">
+                        <img alt="Sarimbit Keluarga" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4LTK2oGufm61VQaGOPMlnIalGqPB3yk9nNC3hA8unQUlxB17XD7Sc4aSvbuV_jPYoKVIwZ_mQs85iHCyR4IcpmovtGyqRxoQPiTJ9NC_d_vgtp-yNpOJF0--4G8QNZMEJ_JA0tFBOOHxcHbgTja1pnW2OCUaG6w6ByNqvfpkmd1MRAb3PUWKLgBsUjxp6Jk396uW0WogUYOkEbyA1xGrOrqSIdzy5GKfGxzubG6K00EJXkU6Hu0L1gI7ZORlQIxwYfSVbhVUi0Ks">
+                    </div>
+                    <span class="font-title-lg text-base md:text-lg text-on-surface group-hover:text-primary transition-colors text-center px-xs font-semibold">Sarimbit Keluarga</span>
+                </a>
+                <!-- Category Item -->
+                <a class="group flex flex-col items-center gap-md" href="#koleksi">
+                    <div class="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden border-4 border-surface-container-high group-hover:border-primary transition-colors duration-300 shadow-md">
+                        <img alt="Perlengkapan Ibadah" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw6NPHkug4KY6DrRW-eVYCtImH1Iya26g3MmAamAXuuAOxGWj2XPQz-7PRL2OBHn52jZICkfXmnxY9gczerl8gR9oVSAwlp9PTseBpgqrtdLUUb862hpD8oeMK9TfxjDcuf29b9XB7bUbK0C620rtPeVsc0-SFxSAwsc-xQKcLY1SVYRDZrK1O9xG5Mn_T0fJDQWDp8zFZsgcPIf25PQv19syedV95BwF4-ju_nTCKpL2zIMeoh9N-BOhaZeIcJDjmIWwkp8Qm2BA">
+                    </div>
+                    <span class="font-title-lg text-base md:text-lg text-on-surface group-hover:text-primary transition-colors text-center px-xs font-semibold">Perlengkapan Ibadah</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us -->
+    <section class="py-xl bg-surface-container-low relative overflow-hidden">
+        <div class="max-w-[1200px] mx-auto px-gutter grid md:grid-cols-3 gap-lg text-center">
+            <div class="p-lg bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow group transition-scale-hover">
+                <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-md group-hover:bg-primary group-hover:text-white transition-colors">
+                    <span class="material-symbols-outlined text-[32px]">verified</span>
+                </div>
+                <h3 class="font-title-lg text-on-surface mb-sm font-semibold">Produk Berkualitas</h3>
+                <p class="text-on-surface-variant text-sm md:text-base">Hanya menggunakan bahan premium pilihan yang nyaman digunakan sepanjang hari.</p>
+            </div>
+            <div class="p-lg bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow group transition-scale-hover">
+                <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-md group-hover:bg-primary group-hover:text-white transition-colors">
+                    <span class="material-symbols-outlined text-[32px]">payments</span>
+                </div>
+                <h3 class="font-title-lg text-on-surface mb-sm font-semibold">Harga Terjangkau</h3>
+                <p class="text-on-surface-variant text-sm md:text-base">Kualitas butik dengan harga yang tetap ramah di kantong untuk seluruh keluarga.</p>
+            </div>
+            <div class="p-lg bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow group transition-scale-hover">
+                <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-md group-hover:bg-primary group-hover:text-white transition-colors">
+                    <span class="material-symbols-outlined text-[32px]">inventory_2</span>
+                </div>
+                <h3 class="font-title-lg text-on-surface mb-sm font-semibold">Koleksi Lengkap</h3>
+                <p class="text-on-surface-variant text-sm md:text-base">Mulai dari gamis, koko, hingga perlengkapan haji & umroh tersedia lengkap.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-xl scroll-mt-20" id="koleksi">
+        <div class="max-w-[1200px] mx-auto px-gutter">
+            <div class="flex justify-between items-end mb-xl">
+                <div>
+                    <h2 class="font-headline-md text-2xl md:text-headline-md text-on-surface font-bold">Koleksi Unggulan</h2>
+                    <p class="text-on-surface-variant text-sm md:text-base">Produk terlaris pilihan Sahabat Hanif</p>
+                </div>
+                <a class="text-primary font-bold hover:underline" href="#koleksi">Lihat Semua</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-lg">
+                
+                <!-- Product Card 1 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group product-card">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img alt="Gamis Marwa Premium" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX3g9N_gXEP3Qk7HCJi-EtA9gBlLyud0NrNu5IVkPmzTzmqVtNqezkDx3y7yWbu_DVozPEFG3nmHjoBVklnM9GKox4evGY46yV40oinmfrROQ4D-7tGJRtNnLdOYSDHw6pmYuU4OGoVnyuC9UOQTK1mAqN9eZairMczNpnAidr1ex7BYfNrdh8Qsahm7l--5Bl38jjXNSdyXT39DgjvrovLybJWDgKHDWn4ncBkd7EbjrlInkLhBLImajXogMYwanfz5A-TGyFJAc">
+                        <div class="absolute top-4 left-4 bg-primary text-white px-sm py-xs rounded text-label-md font-bold shadow-md">BEST SELLER</div>
+                    </div>
+                    <div class="p-md text-center">
+                        <h3 class="font-title-lg text-on-surface mb-xs font-semibold product-title">Gamis Marwa Premium</h3>
+                        <p class="font-headline-md text-primary mb-md font-bold">Rp 450.000</p>
+                        <div class="flex gap-2">
+                            <button class="flex-grow border-2 border-primary text-primary py-sm rounded-lg font-bold hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-sm order-wa-btn" data-product="Gamis Marwa Premium" data-price="Rp 450.000">
+                                <span class="material-symbols-outlined text-[20px]">chat</span>
+                                WhatsApp
+                            </button>
+                            <button class="border-2 border-primary text-primary p-2 rounded-lg hover:bg-primary hover:text-white transition-colors add-to-cart-btn" aria-label="Tambah ke Keranjang">
+                                <span class="material-symbols-outlined">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group product-card">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img alt="Koko Ar-Rayyan Olive" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOyrviDKMpTj-Z9yPcNdmKlwLvPTPVwkdWZwl75dhFvSLS_ITyehtEMI5nNhIlko9y1svyFc0PmkAO9C4gChXza8VNaduOJ0_dkZutrQrF7eWRLqxkVq1Yv70_9W35f4AQjI6QCi4tqNc_YvX_gveKKNTpFI1hWvCLH3apMvPej2yH0gA-wtjGHH8fed070g1YVE_NdRKbABBKxuU5dSDQ9oZwrYPhavgYve5hia8wNJu0Mq-_FlgJklEbYEiO0F5i72KYCWNCPxU">
+                    </div>
+                    <div class="p-md text-center">
+                        <h3 class="font-title-lg text-on-surface mb-xs font-semibold product-title">Koko Ar-Rayyan Olive</h3>
+                        <p class="font-headline-md text-primary mb-md font-bold">Rp 225.000</p>
+                        <div class="flex gap-2">
+                            <button class="flex-grow border-2 border-primary text-primary py-sm rounded-lg font-bold hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-sm order-wa-btn" data-product="Koko Ar-Rayyan Olive" data-price="Rp 225.000">
+                                <span class="material-symbols-outlined text-[20px]">chat</span>
+                                WhatsApp
+                            </button>
+                            <button class="border-2 border-primary text-primary p-2 rounded-lg hover:bg-primary hover:text-white transition-colors add-to-cart-btn" aria-label="Tambah ke Keranjang">
+                                <span class="material-symbols-outlined">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group product-card">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img alt="Hijab Silk Voal Pearl" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlr4_8TOSTCQIz2yUh9J8v-ecUlstc7KgAG3an3o6PxHktN_E_fGI5W3XePWF3rebgfa0iA8y3dnwCqHFCuFhuwBWaXFsgimjzEZjtRzIEfqIEhY9gE6h_I0aS8YVZTUjqyYvDf2xdHG9-4MrZPrHryviq9AmR999Zt7vh19IPqaTTebFdnjUJsdJakXFN23xghlMOtMFT2g-gERJTzQvYErHKm1ONXSRlhHpzAW1YI-6P-O_9x15AAIjir24xu7E6foPIZ5how9c">
+                    </div>
+                    <div class="p-md text-center">
+                        <h3 class="font-title-lg text-on-surface mb-xs font-semibold product-title">Hijab Silk Voal Pearl</h3>
+                        <p class="font-headline-md text-primary mb-md font-bold">Rp 115.000</p>
+                        <div class="flex gap-2">
+                            <button class="flex-grow border-2 border-primary text-primary py-sm rounded-lg font-bold hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-sm order-wa-btn" data-product="Hijab Silk Voal Pearl" data-price="Rp 115.000">
+                                <span class="material-symbols-outlined text-[20px]">chat</span>
+                                WhatsApp
+                            </button>
+                            <button class="border-2 border-primary text-primary p-2 rounded-lg hover:bg-primary hover:text-white transition-colors add-to-cart-btn" aria-label="Tambah ke Keranjang">
+                                <span class="material-symbols-outlined">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group product-card">
+                    <div class="relative overflow-hidden aspect-[3/4]">
+                        <img alt="Sarimbit Royal Family" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBndNMLIz2wujvtHAFDHbcBKE91bKeI1lnn4Ky9Aoq6MOAyLP4k0E4dAxRpPwrUxykVuSK_Onq35o-xz39h69kki04LU2nLMRKYmpdqTwrahdaqreYt66ddxuCNNfXz6iZXNyFSgKmOtgvxhFW0AqgkrqVag2VhE-nWt8_tpbt6bE13uDOFr5RJ0gnb-XwZI1D51RHSr0UikA3y0rYoyHQKmZL8NK-ZiRdlT2vQ1KRRnrzJQsoeBVf3KDBvqXqJo58VKSxt5xJEeHw">
+                        <div class="absolute top-4 left-4 bg-tertiary text-white px-sm py-xs rounded text-label-md font-bold shadow-md">PRE-ORDER</div>
+                    </div>
+                    <div class="p-md text-center">
+                        <h3 class="font-title-lg text-on-surface mb-xs font-semibold product-title">Sarimbit Royal Family</h3>
+                        <p class="font-headline-md text-primary mb-md font-bold">Rp 1.250.000</p>
+                        <div class="flex gap-2">
+                            <button class="flex-grow border-2 border-primary text-primary py-sm rounded-lg font-bold hover:bg-primary hover:text-white transition-colors flex items-center justify-center gap-sm order-wa-btn" data-product="Sarimbit Royal Family" data-price="Rp 1.250.000">
+                                <span class="material-symbols-outlined text-[20px]">chat</span>
+                                WhatsApp
+                            </button>
+                            <button class="border-2 border-primary text-primary p-2 rounded-lg hover:bg-primary hover:text-white transition-colors add-to-cart-btn" aria-label="Tambah ke Keranjang">
+                                <span class="material-symbols-outlined">add_shopping_cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Carousel Section -->
+    <section class="py-xl bg-surface">
+        <div class="max-w-[1200px] mx-auto px-gutter">
+            <div class="bg-primary rounded-[2.5rem] p-lg md:p-xl flex flex-col md:flex-row items-center gap-xl relative overflow-hidden shadow-2xl">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+                <div class="absolute bottom-0 left-0 w-40 h-40 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2"></div>
+                
+                <div class="md:w-1/2 relative z-10 text-white space-y-md">
+                    <span class="bg-white/20 px-md py-xs rounded-full text-label-md font-bold inline-block">JUST ARRIVED</span>
+                    <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg leading-tight font-bold">Koleksi Tunik Zahra</h2>
+                    <p class="text-body-lg text-white/90">Paduan warna pastel yang menenangkan dengan potongan modern yang tetap syar'i. Cocok untuk acara formal maupun santai.</p>
+                    
+                    <div class="flex gap-4 pt-4">
+                        <button class="carousel-prev w-12 h-12 bg-white/10 hover:bg-white/20 text-white rounded-full flex items-center justify-center transition-all border border-white/20 active:scale-90" aria-label="Sebelumnya">
+                            <span class="material-symbols-outlined">arrow_back</span>
+                        </button>
+                        <button class="carousel-next w-12 h-12 bg-white/15 hover:bg-white/25 text-white rounded-full flex items-center justify-center transition-all border border-white/20 active:scale-90" aria-label="Berikutnya">
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 flex gap-md overflow-x-auto pb-md scrollbar-hide carousel-container w-full snap-x">
+                    <div class="min-w-[240px] md:min-w-[280px] aspect-[3/4] bg-white rounded-2xl overflow-hidden flex-shrink-0 shadow-lg snap-start transition-transform hover:scale-102 duration-300">
+                        <img alt="Tunik Zahra Mint" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcaxcfTX06WHDsPSbjTEo_4j1IpTXTEjXRxrTI1oV1qyv7zofxi7DsnIwaYipFWtEnHBVgTT14CYE-i3xYBi32pIjpYN3jra-Zq9PSZLR3HSUHBG1y8k04dmvMQ_r0epQIa_I2Mihg09RIK_iTUm9ajiA3XleHf92oH785-Pw5ZawppMfvPELBDJPWB4X1Jq7rvNkcjo-XxVLBzxuHsKRptGQGTDOYu4YOtHTop62an3bgfDmGl6IRlzRmVe-mo5rfvlWknYboKdc">
+                    </div>
+                    <div class="min-w-[240px] md:min-w-[280px] aspect-[3/4] bg-white rounded-2xl overflow-hidden flex-shrink-0 shadow-lg snap-start transition-transform hover:scale-102 duration-300">
+                        <img alt="Tunik Zahra Rose" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfLyB8GGi_MBC2DSorzl_atOAR0nUV5gTa-Z_I9u2Mf1nxHYSpgWPZGgR_xRkCleODpeyKJbPj41O3kW41ozb0cBmg8IUw2APcV9xtB-dn4l8CGju03Bfi2sqGku7mYKniaM4RyTSeDlggn_U2a7uG1PqQxp6ZLTweyAY3OLZTDRj4jCE_xhwIS2eOQKqpiC92VunuTaPyWjk4Ymk9lmG01Y3k9Y80ldDyQTLwZr8haeI5ScCmr1rrI6NktYBX4poQ1WkaMihJqZY">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-xl">
+        <div class="max-w-[1200px] mx-auto px-gutter">
+            <h2 class="font-headline-md text-[28px] md:text-headline-md text-center text-on-surface mb-xl font-bold">Apa Kata Sahabat Hanif?</h2>
+            <div class="grid md:grid-cols-3 gap-lg">
+                
+                <div class="p-lg bg-surface-container-low rounded-xl border-l-4 border-primary shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex text-primary mb-md">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="text-body-md italic mb-lg text-on-surface-variant">"Bahan gamisnya adem banget, jahitan rapi sekelas butik tapi harga masih oke di kantong. Rekomen banget!"</p>
+                    <div class="flex items-center gap-md">
+                        <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center font-bold text-primary">S</div>
+                        <div>
+                            <p class="font-bold">Siti Aminah</p>
+                            <p class="text-xs text-on-surface-variant">Pembeli Terverifikasi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-lg bg-surface-container-low rounded-xl border-l-4 border-primary shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex text-primary mb-md">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="text-body-md italic mb-lg text-on-surface-variant">"Sarimbit lebaran tahun lalu beli di sini, keluarga suka semua. Warnanya awet walaupun sering dicuci."</p>
+                    <div class="flex items-center gap-md">
+                        <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center font-bold text-primary">H</div>
+                        <div>
+                            <p class="font-bold">H. Ahmad Fauzi</p>
+                            <p class="text-xs text-on-surface-variant">Pembeli Terverifikasi</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-lg bg-surface-container-low rounded-xl border-l-4 border-primary shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex text-primary mb-md">
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                        <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+                    </div>
+                    <p class="text-body-md italic mb-lg text-on-surface-variant">"CS-nya ramah banget bantu pilih ukuran yang pas lewat WhatsApp. Pengiriman juga cepet sampai ke luar kota."</p>
+                    <div class="flex items-center gap-md">
+                        <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center font-bold text-primary">R</div>
+                        <div>
+                            <p class="font-bold">Rina Kartika</p>
+                            <p class="text-xs text-on-surface-variant">Pembeli Terverifikasi</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="tentang-kami" class="py-xl bg-surface-container-highest scroll-mt-20">
+        <div class="max-w-[1200px] mx-auto px-gutter grid md:grid-cols-2 gap-xl items-center">
+            <div class="rounded-3xl overflow-hidden shadow-xl max-w-[500px] md:max-w-full mx-auto">
+                <img alt="Toko Griya Hanif" class="w-full h-full object-cover transition-transform duration-700 hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYnwzpoygPbPt7mQ6y0OjaM53zk4UgZJ5abzn6ER-nyvdeaX09JB-i7rg4FQxs90kqWDbyU-ROKJZ-i_tjuQu4ndTpS3tSD44XPvtV-Q2SI3-KGs-fm7dNlgCjt-5W559ALkCe67nXzJM5ECuWgk4pa03shrSPRWjN86lciW-zjdIA_lwaWQjwrHb0D44a6-RUfkOgBw9t7g80_hYBeAw6eOeqkOnoyU4WqNlZ5kP2SYehKakC3B72KhMeq13xJqUtKSOHJIN0x2o">
+            </div>
+            <div class="space-y-md">
+                <h2 class="font-headline-md text-[28px] md:text-headline-md text-on-surface font-bold leading-tight">Mengenal Griya Hanif</h2>
+                <p class="text-body-lg text-on-surface-variant">Berdiri sejak tahun 2015, Griya Hanif hadir sebagai rumah bagi kebutuhan fashion muslim keluarga. Kami percaya bahwa berbusana syar'i bukan hanya soal menjalankan kewajiban, tapi juga cara mengekspresikan jati diri yang elegan dan profesional.</p>
+                <div class="space-y-sm">
+                    <div class="flex items-start gap-md">
+                        <span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+                        <p class="text-body-md text-on-surface">Visi kami menjadi pusat fashion muslim terpercaya di Indonesia.</p>
+                    </div>
+                    <div class="flex items-start gap-md">
+                        <span class="material-symbols-outlined text-primary mt-1">check_circle</span>
+                        <p class="text-body-md text-on-surface">Misi kami menyediakan produk berkualitas dengan pelayanan yang ramah dan amanah.</p>
+                    </div>
+                </div>
+                <button class="bg-primary text-white px-lg py-md rounded-lg font-bold hover:bg-primary/95 transition-opacity shadow-md hover:scale-102 active:scale-95 duration-200">Baca Selengkapnya</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-xl scroll-mt-20">
+        <div class="max-w-[800px] mx-auto px-gutter">
+            <h2 class="font-headline-md text-[28px] md:text-headline-md text-center text-on-surface mb-xl font-bold">Pertanyaan Sering Diajukan (FAQ)</h2>
+            <div class="space-y-md">
+                
+                <div class="border border-outline-variant rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full flex justify-between items-center p-md bg-white hover:bg-surface-container transition-colors text-left font-semibold faq-btn">
+                        <span>Bagaimana cara memesan produk Griya Hanif?</span>
+                        <span class="material-symbols-outlined chevron transition-transform text-primary font-bold">expand_more</span>
+                    </button>
+                    <div class="hidden p-md bg-surface text-on-surface-variant border-t border-outline-variant/60 accordion-content">
+                        Pemesanan dapat dilakukan melalui Website ini atau klik tombol "Consult via WhatsApp" untuk berbicara langsung dengan admin kami.
+                    </div>
+                </div>
+
+                <div class="border border-outline-variant rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full flex justify-between items-center p-md bg-white hover:bg-surface-container transition-colors text-left font-semibold faq-btn">
+                        <span>Apakah bisa kirim ke luar kota?</span>
+                        <span class="material-symbols-outlined chevron transition-transform text-primary font-bold">expand_more</span>
+                    </button>
+                    <div class="hidden p-md bg-surface text-on-surface-variant border-t border-outline-variant/60 accordion-content">
+                        Ya, kami melayani pengiriman ke seluruh wilayah Indonesia menggunakan ekspedisi terpercaya seperti JNE, J&T, dan POS Indonesia.
+                    </div>
+                </div>
+
+                <div class="border border-outline-variant rounded-xl overflow-hidden shadow-sm">
+                    <button class="w-full flex justify-between items-center p-md bg-white hover:bg-surface-container transition-colors text-left font-semibold faq-btn">
+                        <span>Apakah produk bisa ditukar jika ukuran tidak pas?</span>
+                        <span class="material-symbols-outlined chevron transition-transform text-primary font-bold">expand_more</span>
+                    </button>
+                    <div class="hidden p-md bg-surface text-on-surface-variant border-t border-outline-variant/60 accordion-content">
+                        Bisa. Kami memberikan garansi tukar ukuran maksimal 3 hari setelah barang diterima, dengan syarat tag masih terpasang dan barang dalam kondisi semula.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section id="kontak" class="py-xl bg-surface-container-low scroll-mt-20">
+        <div class="max-w-[1200px] mx-auto px-gutter">
+            <div class="bg-white rounded-3xl overflow-hidden shadow-xl grid md:grid-cols-2">
+                <div class="p-lg md:p-xl space-y-lg">
+                    <h2 class="font-headline-md text-2xl md:text-headline-md text-on-surface font-bold">Kunjungi Toko Kami</h2>
+                    <div class="space-y-md">
+                        <div class="flex items-start gap-md">
+                            <span class="material-symbols-outlined text-primary text-[28px] mt-1">location_on</span>
+                            <div>
+                                <p class="font-bold text-on-surface">Alamat:</p>
+                                <p class="text-on-surface-variant">3 Blok F4 No, Perum TAS No.2, Warsah, Grabagan, Kec. Tulangan, Sidoarjo, Jawa Timur 61273</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-md">
+                            <span class="material-symbols-outlined text-primary text-[28px] mt-1">schedule</span>
+                            <div>
+                                <p class="font-bold text-on-surface">Jam Operasional:</p>
+                                <p class="text-on-surface-variant">Senin - Minggu: 09.00 - 21.00 WIB</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-md">
+                            <span class="material-symbols-outlined text-primary text-[28px] mt-1">call</span>
+                            <div>
+                                <p class="font-bold text-on-surface">Hubungi Kami:</p>
+                                <p class="text-on-surface-variant">+62 857-4681-4181</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[300px] md:h-auto bg-surface-variant relative overflow-hidden group">
+                    <!-- Map Visual -->
+                    <img alt="Map Location" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZuc0nkshwgnfa0sWgTwzQQhsur9i7MkhhlCrYeGeZ7P2YKFcNC4_EQdMj3TsuKZ80UFSV8dcdDBx9FL4R5VJNaaHlxmXeMrjfYiYfUQHMiaGfQxH-pyn8ALR17BoStmR8TtmvAzODWxGtePPlVBFfgIfpv7TzCbBEh0QShbEr91J-hFY7B3StXmMwt8tTBlmMZLT1uv2mE1sZANwXbwByzm-y9FkselbpSV7UHYMVFTV2tmHQ99Lp-V5qwAahepjOFAPH7U8KZN0">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-surface-container-low dark:bg-surface-container-lowest border-t border-outline-variant/60 pb-20 md:pb-0">
+        <div class="max-w-[1200px] mx-auto px-gutter py-xl flex flex-col md:flex-row justify-between gap-lg">
+            <div class="max-w-xs space-y-md">
+                <div class="font-headline-md text-3xl font-bold text-primary">Griya Hanif</div>
+                <p class="text-on-surface-variant text-sm md:text-base">Solusi terbaik untuk kebutuhan fashion muslim keluarga Anda dengan kualitas premium dan pelayanan sepenuh hati.</p>
+                <div class="flex gap-md">
+                    <a class="w-10 h-10 rounded-full border border-outline hover:border-primary flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-sm active:scale-90" href="#" aria-label="Facebook">
+                        <span class="material-symbols-outlined text-sm">face_nod</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full border border-outline hover:border-primary flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-sm active:scale-90" href="#" aria-label="Instagram">
+                        <span class="material-symbols-outlined text-sm">photo_camera</span>
+                    </a>
+                    <a class="w-10 h-10 rounded-full border border-outline hover:border-primary flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-sm active:scale-90" href="#" aria-label="YouTube">
+                        <span class="material-symbols-outlined text-sm">movie_edit</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-2 gap-lg sm:gap-xl">
+                <div>
+                    <h4 class="font-bold mb-md text-primary">Menu</h4>
+                    <ul class="space-y-sm text-sm md:text-base">
+                        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#koleksi">Produk</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#tentang-kami">Tentang Kami</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#faq">FAQ</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#kontak">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-md text-primary">Bantuan</h4>
+                    <ul class="space-y-sm text-sm md:text-base">
+                        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Kebijakan Privasi</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Syarat & Ketentuan</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Pengembalian</a></li>
+                        <li><a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Cek Resi</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="max-w-[1200px] mx-auto px-gutter py-md border-t border-outline-variant/60 text-center md:text-left">
+            <p class="text-on-surface-variant text-sm md:text-base">© 2024 Griya Hanif. Professional Muslim Fashion.</p>
+        </div>
+    </footer>
+
+    <!-- Bottom Navigation Bar (Mobile Only) -->
+    <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-surface/90 backdrop-blur-lg dark:bg-surface-dim/90 shadow-[0_-4px_10px_rgba(0,0,0,0.05)] md:hidden border-t border-outline-variant/30">
+        <a class="flex flex-col items-center justify-center text-primary rounded-xl p-2 scale-90 transition-transform font-bold" href="#">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[10px] tracking-wide mt-0.5">Home</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:text-primary transition-colors" href="#kategori">
+            <span class="material-symbols-outlined">category</span>
+            <span class="text-[10px] tracking-wide mt-0.5">Kategori</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:text-primary transition-colors" href="#koleksi">
+            <span class="material-symbols-outlined">checkroom</span>
+            <span class="text-[10px] tracking-wide mt-0.5">Produk</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:text-primary transition-colors" href="https://wa.me/6285746814181" target="_blank">
+            <span class="material-symbols-outlined">chat</span>
+            <span class="text-[10px] tracking-wide mt-0.5">WhatsApp</span>
+        </a>
+    </nav>
+
+    <!-- Floating WhatsApp Button (Desktop Only) -->
+    <a class="hidden md:flex fixed bottom-8 right-8 bg-[#25D366] text-white p-4 rounded-full shadow-2xl items-center gap-sm group hover:scale-108 active:scale-95 transition-all z-50" href="https://wa.me/6285746814181" target="_blank" aria-label="Konsultasi WhatsApp">
+        <span class="material-symbols-outlined text-[32px]">chat</span>
+        <span class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-500 whitespace-nowrap font-bold text-sm tracking-wide">Chat Konsultasi</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="app.js" defer></script>
+</body>
+</html>
